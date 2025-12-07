@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🌌 Solar System Image Gallery 🌌</h1>
+        <p>Explore planets, the Sun, and the Moon!</p>
+    </header>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="planet">Planets</button>
+        <button class="filter-btn" data-filter="star">Sun</button>
+        <button class="filter-btn" data-filter="moon">Moon</button>
+    </div>
+
+    <!-- MAIN GALLERY GRID -->
+    <div class="gallery-grid">
+        <div class="img-item planet">
+            <img src="images/mercury.jpg" alt="Mercury" data-caption="Mercury">
+            <p class="thumb-caption">Mercury</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/venus.jpg" alt="Venus" data-caption="Venus">
+            <p class="thumb-caption">Venus</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/earth.jpg" alt="Earth" data-caption="Earth">
+            <p class="thumb-caption">Earth</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/mars.jpg" alt="Mars" data-caption="Mars">
+            <p class="thumb-caption">Mars</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/jupiter.jpg" alt="Jupiter" data-caption="Jupiter">
+            <p class="thumb-caption">Jupiter</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/saturn.jpg" alt="Saturn" data-caption="Saturn">
+            <p class="thumb-caption">Saturn</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/uranus.jpg" alt="Uranus" data-caption="Uranus">
+            <p class="thumb-caption">Uranus</p>
+        </div>
+        <div class="img-item planet">
+            <img src="images/neptune.jpg" alt="Neptune" data-caption="Neptune">
+            <p class="thumb-caption">Neptune</p>
+        </div>
+        <div class="img-item star">
+            <img src="images/sun.jpg" data-caption="Sun" class="sun">
+            <p class="thumb-caption">Sun</p>
+        </div>
+        <div class="img-item moon">
+            <img src="images/moon.jpg" data-caption="Moon" class="moon">
+            <p class="thumb-caption">Moon</p>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX VIEW -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+        <p id="lightbox-caption"></p>
+
+        <button id="light-prev" class="light-nav">&#10094;</button>
+        <button id="light-next" class="light-nav">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
